@@ -1,29 +1,23 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&duration=4000&color=0999A4&width=600&height=100&lines=Hello%2C+There!+%F0%9F%91%8B;This+is+Abdulaziz+Aleissa....+%F0%9F%98%80;Nice+to+meet+you+%F0%9F%8E%88)](https://git.io/typing-svg)
+# Hi, I'm Abdulaziz 👋
 
-I'm a passionate Data Analyst dedicated to expanding my data skills. From data cleaning and manipulation to building predictive models, I'm on a journey to master data-driven insights and solutions.
+Full Stack Developer based in Riyadh, working across data, BI, and AI-enabled applications. I build end-to-end products — from data pipelines and models to the interfaces people actually use.
 
-### 🌱 Currently Growing:
-- Exploring Machine Learning and Data Science techniques
-- Diving deep into Data Visualization to communicate insights effectively
-- Experimenting with Multi-output Classification and Pipeline Automation
+## What I work with
 
-### 🛠️ Tools & Technologies:
-- Python (Pandas, Scikit-Learn, NLTK)
-- SQL and Hive for data manipulation and extraction
-- Apache Spark for big data processing
-- Machine Learning: Working with classification models
+- **Languages:** Python, TypeScript/JavaScript, C#, SQL
+- **Data & ML:** Pandas, NumPy, scikit-learn, NLTK, Power BI, ETL pipelines
+- **Web:** React, HTML/CSS, Flask, ASP.NET Core
+- **Practices:** Agile delivery (Professional Scrum Master), process improvement (Lean Six Sigma Black & Green Belt)
 
-### 📈 Projects:
-- [Multi-output Classification with Scikit-Learn and NLTK](https://github.com/Abdulaziz-Aleissa/disaster-response-pipelines/blob/main/README.md)
-- [ETL Pipelines for data migration and processing](https://github.com/Abdulaziz-Aleissa/disaster-response-pipelines/blob/main/README.md)
-- [Visualization Dashboards for interactive data storytelling](https://github.com/Abdulaziz-Aleissa/healthcare-stroke-data/blob/main/README.md)
-- Data Entry and Dashboard <b>(Classified)</b>
-- Investigate a Hospital Dataset <b>(Classified)</b>
-- Wrangle and Analyze Data from Twitter
-- Real Estate Market Analysis
-- Predicting Course Completion for Tuwaiq Academy
+## Featured projects
 
-### 📫 Reach Me:
+- **[AgenticAlpha](https://github.com/Abdulaziz-Aleissa/AgenticAlpha)** — Multi-agent financial analysis system built with CrewAI.
+- **[Quantitative Finance Analyzer](https://github.com/Abdulaziz-Aleissa/quantitative-finance-analyzer)** — Python toolkit for quantitative financial analysis, with architecture docs and tests.
+- **[Disaster Response Pipelines](https://github.com/Abdulaziz-Aleissa/disaster-response-pipelines)** — ML pipeline and Flask app that classifies disaster-response messages into categories.
+- **[Stock Price Predictor](https://github.com/Abdulaziz-Aleissa/Stock-Price-Predictor)** — Python project for stock price prediction and analysis.
+- **[NZWalks](https://github.com/Abdulaziz-Aleissa/NZWalks)** — ASP.NET Core Web API built with C#.
+- **[Healthcare Stroke Data](https://github.com/Abdulaziz-Aleissa/healthcare-stroke-data)** — Exploratory analysis and predictive modelling of stroke risk factors.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/abdulaziz-aleissa/)
+## Connect
 
+- LinkedIn: https://www.linkedin.com/in/abdulaziz-aleissa
